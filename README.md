@@ -1,52 +1,52 @@
-# Dashboard
+# Dashboard Application (Portfolio Project)
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.0.
+Este repositório contém um aplicativo de dashboard desenvolvido com Angular v21 para fins de portfólio. O objetivo é demonstrar conhecimentos práticos em:
 
-## Development server
+- Estrutura modular com **feature modules** e carregamento lazy
+- Componentes **standalone** e arquitetura baseada em sinais
+- Autenticação simples (login/logout) com **guards** e **interceptors**
+- Layout responsivo usando **Angular Material** (sidenav, toolbar, formulários)
+- CRUD completo de usuários com **Reactive Forms** e **HttpClient**
+- Visualização de métricas e gráfico usando **Chart.js**
+- Roteamento protegido e navegação dinâmica
 
-To start a local development server, run:
+## Como usar
 
-```bash
-ng serve
-```
+1. Clone o repositório:
+   ```bash
+   git clone <url-do-repo>
+   cd dashboard
+   ```
+2. Instale as dependências:
+   ```bash
+   npm install
+   ```
+3. Inicie o servidor de desenvolvimento:
+   ```bash
+   npm start
+   ```
+4. Acesse `http://localhost:4200` e faça login com `admin@email.com` / `123`.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## Estrutura-chave
 
-## Code scaffolding
+- `src/app/core` — serviços, guardas e interceptors globais
+- `src/app/features` — módulos `auth`, `dashboard` e `users`
+- `src/app/layout` — componente `Shell` com interface Material
+- `src/app/shared/material.module.ts` — centraliza importações do Angular Material
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Testes
 
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+Alguns testes unitários básicos foram gerados pelo CLI e podem ser executados com:
 
 ```bash
-ng test
+npm test
 ```
 
-## Running end-to-end tests
+Eles servem como ponto de partida para ampliar a cobertura.
 
-For end-to-end (e2e) testing, run:
+---
+
+Esse projeto é perfeito para mostrar em um portfólio ou servir como base para aplicações corporativas. Sinta-se à vontade para editar e personalizar.
 
 ```bash
 ng e2e
