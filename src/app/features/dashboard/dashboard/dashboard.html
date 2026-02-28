@@ -1,0 +1,14 @@
+<p>dashboard works!</p><section class="metrics">
+  <div class="metric">
+    <h3>Total de usuários</h3>
+    <p>{{ totalUsers() }}</p>
+  </div>
+  <div class="metric">
+    <h3>Vendas</h3>
+    <p>{{ totalSales() | number }}</p>
+  </div>
+</section>
+
+<section class="chart">
+  <canvas #growthChart></canvas>
+</section>

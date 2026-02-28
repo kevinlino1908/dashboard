@@ -1,0 +1,7 @@
+form div {
+  margin-bottom: 0.5rem;
+}
+form label {
+  display: block;
+  font-weight: bold;
+}

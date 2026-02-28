@@ -1,0 +1,12 @@
+<p>user-form works!</p><form [formGroup]="form" (ngSubmit)="save()">
+  <div>
+    <label>Nome</label>
+    <input formControlName="name" />
+  </div>
+  <div>
+    <label>E-mail</label>
+    <input formControlName="email" />
+  </div>
+  <button type="submit" [disabled]="form.invalid">Salvar</button>
+  <button type="button" (click)="cancel()">Cancelar</button>
+</form>
